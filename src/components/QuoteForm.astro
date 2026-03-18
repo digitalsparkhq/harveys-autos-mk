@@ -1,0 +1,151 @@
+---
+// QuoteForm.astro
+---
+<div id="booking-modal" class="fixed inset-0 z-[110] flex items-center justify-center px-4 py-6 opacity-0 pointer-events-none transition-opacity duration-300 bg-gray-900/80 backdrop-blur-sm">
+  
+  <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl flex flex-col max-h-[90vh] overflow-hidden transform scale-95 transition-transform duration-300" id="modal-content">
+    
+    <div class="bg-gray-900 px-6 py-4 flex justify-between items-center flex-shrink-0 border-b-4 border-harvey-red">
+      <h3 class="text-xl md:text-2xl font-black text-white uppercase italic tracking-wide">Request a Quote / Recovery</h3>
+      
+      <button id="close-modal-btn" type="button" class="cursor-pointer text-gray-300 hover:text-harvey-red hover:scale-110 transition-all p-1" aria-label="Close modal">
+        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <form id="whatsapp-booking-form" class="p-6 md:p-8 space-y-6 overflow-y-auto flex-grow custom-scrollbar">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Vehicle Reg <span class="text-harvey-red">*</span></label>
+          <input id="wa-reg" type="text" placeholder="e.g. AB12 CDE" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors uppercase" required>
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Make & Model <span class="text-harvey-red">*</span></label>
+          <input id="wa-make" type="text" placeholder="e.g. Ford Transit" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors" required>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Type of Service <span class="text-harvey-red">*</span></label>
+          <select id="wa-issue" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors font-medium appearance-none" required>
+            <option value="" disabled selected>Select an option...</option>
+            <option value="Roadside Recovery / Breakdown">🚨 Roadside Recovery / Breakdown</option>
+            <option value="Mobile Mechanic Visit">🔧 Mobile Mechanic Visit</option>
+            <option value="Workshop Repair (Heavy)">⚙️ Workshop Repair (Heavy)</option>
+            <option value="DPF Cleaning / Limp Mode">💨 DPF Cleaning / Limp Mode</option>
+            <option value="MOT / Full Service">📋 MOT / Full Service</option>
+            <option value="Diagnostics / Warning Light">💻 Diagnostics / Warning Light</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Urgency <span class="text-harvey-red">*</span></label>
+          <select id="wa-urgency" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors font-medium appearance-none" required>
+            <option value="" disabled selected>How soon?</option>
+            <option value="EMERGENCY - Stranded Now">🚨 EMERGENCY - Stranded Now!</option>
+            <option value="ASAP - Needs fixing quickly">ASAP - Needs fixing quickly</option>
+            <option value="Routine Booking">Routine Booking</option>
+            <option value="Just looking for a quote">Just looking for a quote</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Vehicle Location (Postcode or Area) <span class="text-harvey-red">*</span></label>
+        <input id="wa-location" type="text" placeholder="e.g. MK1 1ST or A5 near Bletchley" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors" required>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Your Name <span class="text-harvey-red">*</span></label>
+          <input id="wa-name" type="text" placeholder="John Doe" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors" required>
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-gray-800 mb-2 uppercase tracking-wide">Phone Number <span class="text-harvey-red">*</span></label>
+          <input id="wa-phone" type="tel" placeholder="07123 456789" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:border-harvey-red focus:bg-white transition-colors" required>
+        </div>
+      </div>
+
+      <div class="pt-4 pb-2">
+        <button type="submit" class="w-full cursor-pointer bg-harvey-red text-white text-xl font-black uppercase tracking-widest py-4 rounded-xl shadow-[0_6px_0_0_#991b1b] active:shadow-none active:translate-y-1 transition-all hover:bg-red-700">
+          Send via WhatsApp
+        </button>
+      </div>
+      <p class="text-center text-xs text-gray-500 font-semibold">Hitting submit will open WhatsApp with your pre-filled details.</p>
+    </form>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById('booking-modal');
+  const modalContent = document.getElementById('modal-content');
+  const closeBtn = document.getElementById('close-modal-btn');
+  // This targets ANY element on your site with the class 'btn-open-modal'
+  const openBtns = document.querySelectorAll('.btn-open-modal');
+  
+  const waForm = document.getElementById('whatsapp-booking-form') as HTMLFormElement;
+
+  function openModal() {
+    modal?.classList.remove('opacity-0', 'pointer-events-none');
+    modalContent?.classList.remove('scale-95');
+    modalContent?.classList.add('scale-100');
+    document.body.classList.add('overflow-hidden');
+  }
+
+  function closeModal() {
+    modal?.classList.add('opacity-0', 'pointer-events-none');
+    modalContent?.classList.remove('scale-100');
+    modalContent?.classList.add('scale-95');
+    document.body.classList.remove('overflow-hidden');
+  }
+
+  // Attach event listeners to all buttons meant to open the modal
+  openBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openModal();
+    });
+  });
+  
+  closeBtn?.addEventListener('click', closeModal);
+  modal?.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  // Handle WhatsApp Form Submission
+  waForm?.addEventListener('submit', (e) => {
+    e.preventDefault(); 
+
+    // Grab field values
+    const reg = (document.getElementById('wa-reg') as HTMLInputElement)?.value || '';
+    const make = (document.getElementById('wa-make') as HTMLInputElement)?.value || '';
+    const issue = (document.getElementById('wa-issue') as HTMLSelectElement)?.value || '';
+    const urgency = (document.getElementById('wa-urgency') as HTMLSelectElement)?.value || '';
+    const location = (document.getElementById('wa-location') as HTMLInputElement)?.value || '';
+    const name = (document.getElementById('wa-name') as HTMLInputElement)?.value || '';
+    const phone = (document.getElementById('wa-phone') as HTMLInputElement)?.value || '';
+
+    // Format the message for WhatsApp
+    const rawMessage = `*Harvey's Autos MK - Web Enquiry*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Location:* ${location}\n\n*Vehicle Reg:* ${reg}\n*Make & Model:* ${make}\n*Service Required:* ${issue}\n*Urgency:* ${urgency}`;
+
+    // Encode for URL
+    const encodedMessage = encodeURIComponent(rawMessage);
+
+    // Harvey's Autos MK Number
+    const whatsappNumber = "447904625999";
+    
+    // Create the wa.me link
+    const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+    // Open WhatsApp in a new tab
+    window.open(whatsappURL, '_blank');
+
+    // Close the modal and clear the form
+    closeModal();
+    waForm.reset();
+  });
+</script>

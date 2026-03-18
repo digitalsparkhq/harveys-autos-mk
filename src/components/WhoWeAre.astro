@@ -1,0 +1,77 @@
+---
+// WhoWeAre.astro
+---
+
+<section id="who-we-are" class="pt-40 pb-24 bg-white relative overflow-hidden">
+  
+  <div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: radial-gradient(#1f2937 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      
+      <div class="order-2 lg:order-1 flex flex-col justify-center">
+        <div class="inline-block bg-gray-900 text-white px-4 py-1.5 rounded-full text-sm font-bold uppercase tracking-widest mb-6 w-max shadow-sm">
+          The Man Behind The Wrench
+        </div>
+        
+        <h2 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-6 uppercase italic tracking-tight">
+          We Don't Give Up.<br/>
+          <span class="text-harvey-red">We Fix It.</span>
+        </h2>
+        
+        <div class="space-y-6 text-lg md:text-xl text-gray-600 font-medium leading-relaxed">
+          <p>
+            At Harvey's Autos MK, we operate on a simple but powerful philosophy: <strong class="text-gray-900">when something is broken, you don't throw it away—you fix it.</strong>
+          </p>
+          <p>
+            We know exactly how stressful it is when your vehicle lets you down. Whether you are stranded on the side of the A5 in the dead of night or facing a complex engine fault, giving up is never an option for us. 
+          </p>
+          <p>
+            Every breakdown is a challenge, and we face them head-on. From emergency 24/7 roadside recoveries to full workshop rebuilds, we bring resilience, honest hard work, and expert knowledge to every single job to get you back on the road safely.
+          </p>
+        </div>
+
+        <div class="mt-8 mb-4 bg-gray-50 p-6 rounded-2xl border border-gray-100 shadow-sm">
+          <div class="flex justify-between items-end mb-3">
+            <div class="flex items-center gap-2">
+              <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <span class="font-bold text-gray-900 text-lg md:text-xl uppercase tracking-wide">Client Satisfaction</span>
+            </div>
+            <span class="font-black text-harvey-red text-2xl">98%</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-harvey-red h-2.5 rounded-full" style="width: 98%"></div>
+          </div>
+          <p class="text-sm text-gray-500 mt-3 font-semibold">Based on hundreds of local roadside recoveries and workshop repairs.</p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-5">
+          <a href="/about" class="bg-gray-900 hover:bg-gray-800 text-white font-black py-4 px-8 rounded-xl text-lg shadow-lg transform transition-all duration-300 hover:-translate-y-1 text-center uppercase italic tracking-wider">
+            Read Our Story
+          </a>
+          <a href="tel:07904625999" class="bg-white border-2 border-gray-200 hover:border-harvey-red text-gray-900 font-black py-4 px-8 rounded-xl text-lg shadow-sm transform transition-all duration-300 hover:-translate-y-1 text-center uppercase italic tracking-wider flex justify-center items-center gap-2 group">
+            <svg class="w-6 h-6 text-gray-400 group-hover:text-harvey-red transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            Speak to Harvey
+          </a>
+        </div>
+      </div>
+
+      <div class="order-1 lg:order-2 relative group mt-12 lg:mt-0">
+        <div class="absolute inset-0 bg-harvey-red rounded-3xl transform translate-x-4 translate-y-4 group-hover:translate-x-6 group-hover:translate-y-6 transition-transform duration-500 ease-out -z-10"></div>
+        
+        <div class="relative rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-gray-100 aspect-[6/7]">
+          <img 
+            src="/images/harvey-owner.jpg" 
+            alt="Harvey sitting on his car bonnet under a clear sky" 
+            class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105"
+            width="600"
+            height="700"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

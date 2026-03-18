@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About Us | Harvey's Autos MK" description="Learn about the dedicated team behind Harvey's Autos MK. Providing 24/7 roadside recovery and expert mobile mechanic services across Milton Keynes.">
+  
+  <main>
+    <section class="relative min-h-[50vh] flex items-center pt-32 pb-20 overflow-hidden bg-gray-950">
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="/images/about-hero.jpg" 
+          alt="Harvey's Autos MK Workshop" 
+          class="w-full h-full object-cover opacity-60"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-gray-950/90 via-gray-950/70 to-gray-950"></div>
+      </div>
+
+      <div class="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl mt-12">
+        <div class="inline-block bg-harvey-red text-white px-4 py-1.5 rounded-full text-sm font-bold uppercase tracking-widest mb-6 shadow-sm">
+          More Than Just A Garage
+        </div>
+        <h1 class="text-4xl md:text-6xl font-black text-white leading-tight mb-6 uppercase italic tracking-tight">
+          Driven by <span class="text-harvey-red">Dedication.</span>
+        </h1>
+        <p class="text-xl text-gray-300 font-medium">
+          We are Milton Keynes' most trusted 24/7 mobile mechanics and roadside recovery specialists. 
+        </p>
+      </div>
+    </section>
+
+    <section class="py-24 bg-white relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gray-200 rounded-3xl transform -translate-x-4 translate-y-4 group-hover:-translate-x-6 group-hover:translate-y-6 transition-transform duration-500 ease-out -z-10"></div>
+            
+            <div class="relative rounded-3xl overflow-hidden border-4 border-white shadow-[0_20px_50px_rgba(0,0,0,0.15)] bg-gray-100 aspect-[6/7]">
+              <img 
+                src="/images/about.jpg" 
+                alt="Harvey, Owner of Harvey's Autos MK" 
+                class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="flex flex-col justify-center">
+            <h2 class="text-3xl md:text-4xl font-black text-gray-900 leading-tight mb-6 uppercase italic tracking-tight">
+              A Local Mechanic You Can <span class="text-harvey-red">Actually Trust.</span>
+            </h2>
+            
+            <div class="space-y-6 text-lg text-gray-600 leading-relaxed">
+              <p>
+                The automotive industry is full of mechanics who want to get you in and out as quickly as possible, often replacing parts that could have been saved. That’s not how we do things at <strong class="text-gray-900">Harvey's Autos MK</strong>.
+              </p>
+              <p>
+                Our philosophy is built on resilience and genuine problem-solving. When you bring a problem to us—whether it's a terrifying breakdown on a dark road, or a stubborn limp-mode issue that other garages can't figure out—we don't just throw new, expensive parts at it and hope for the best. <strong class="text-harvey-red">We diagnose it, we understand it, and we fix it.</strong>
+              </p>
+              <p>
+                We started this business to provide the drivers of Milton Keynes with a service they could rely on at any hour of the day or night. That's why our roadside recovery operates 24/7, and why our mobile mechanics will bring the workshop directly to your driveway.
+              </p>
+              <p class="font-bold text-gray-900 italic">
+                "When you face a challenge, you don't give up. You learn to overcome it."
+              </p>
+            </div>
+
+            <div class="mt-10">
+              <button type="button" class="btn-open-modal inline-flex justify-center items-center gap-2 bg-harvey-red hover:bg-red-700 text-white font-black py-4 px-8 rounded-xl text-lg shadow-lg transform transition-all duration-300 hover:-translate-y-1 uppercase italic tracking-wider cursor-pointer">
+                Book With Us Today
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-gray-50 border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-black text-gray-900 mb-4 uppercase italic tracking-tight">
+            The Harvey's Autos <span class="text-harvey-red">Guarantee</span>
+          </h2>
+          <div class="h-1 w-20 bg-harvey-red mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow duration-300">
+            <div class="text-5xl mb-4">⏱️</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Rapid 24/7 Response</h3>
+            <p class="text-gray-600">Breakdowns don't wait for business hours. Neither do we. We're on call day and night across MK.</p>
+          </div>
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow duration-300">
+            <div class="text-5xl mb-4">🧰</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Honest Diagnostics</h3>
+            <p class="text-gray-600">We tell you exactly what is wrong, show you the parts, and never charge for work you don't need.</p>
+          </div>
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow duration-300">
+            <div class="text-5xl mb-4">📍</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">We Come To You</h3>
+            <p class="text-gray-600">Why tow it if we can fix it there? Our mobile mechanic service brings the garage to your driveway.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</Layout>

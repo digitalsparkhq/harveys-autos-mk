@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors pulled directly from the Harvey's Autos MK logo */
+  --color-harvey-red: #c62828; /* Deep red from the car */
+  --color-harvey-grey: #9ca3af; /* Silver/grey from the spanner/gear */
+  --color-harvey-dark: #1f2937; /* Dark text for high contrast */
+}
+
+body {
+  @apply text-harvey-dark bg-gray-50 antialiased font-sans;
+}
